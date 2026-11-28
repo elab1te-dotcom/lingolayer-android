@@ -163,7 +163,7 @@ class LiveCaptionOverlayService : Service(), LifecycleOwner, SavedStateRegistryO
     private fun connectTranscriptionSocket() {
         val client = OkHttpClient()
         val request = Request.Builder()
-            .url("wss://ais-dev-zgdypkgog6co5chyiejyrw-128629057281.asia-east1.run.app/ws/transcribe")
+            .url("wss://ais-pre-zgdypkgog6co5chyiejyrw-128629057281.asia-east1.run.app/ws/transcribe")
             .build()
 
         webSocket = client.newWebSocket(request, object : WebSocketListener() {
